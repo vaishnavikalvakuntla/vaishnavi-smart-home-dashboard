@@ -1,0 +1,8 @@
+[
+  {"id":1,"name":"Living Room Light","status":true,"temp":72},
+  {"id":2,"name":"Kitchen Thermostat","status":false,"temp":68},
+  {"id":3,"name":"Front Door Camera","status":true,"temp":null},
+  {"id":4,"name":"Bedroom Lamp","status":false,"temp":70},
+  {"id":5,"name":"Garage Sensor","status":true,"temp":null},
+  {"id":6,"name":"Backyard Sprinkler","status":false,"temp":null}
+]
